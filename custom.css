@@ -1,0 +1,12 @@
+/* Полностью скрываем исходный текст */
+div.text-2xl.font-medium {
+    font-size: 0 !important;
+}
+
+/* Показываем наш заголовок */
+div.text-2xl.font-medium::after {
+    content: "Добро пожаловать в SOVAI";
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: inherit;
+}
