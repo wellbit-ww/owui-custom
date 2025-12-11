@@ -10,3 +10,49 @@ div.text-2xl.font-medium::after {
     font-weight: 500;
     color: inherit;
 }
+
+/* Скрытие нижней надписи "OpenWebUI v0.6.41" */
+div.flex.w-full.text-center.items-center.justify-center.self-start {
+    display: none !important;
+}
+
+/* Красная обводка вокруг сообщения пользователя */
+div.rounded-3xl.max-w-\[90\%\] {
+    border: 2px solid #ff3333 !important;
+}
+
+/* Красная обводка вокруг блока ввода сообщения */
+#message-input-container {
+    border: 2px solid #ff3333 !important;
+    border-radius: 12px !important; /* чтобы не ломалась форма */
+}
+
+/* Увеличение аватара модели (иконки возле названия модели) */
+button img.size-9,
+button img[size],
+img.rounded-full.border-gray-100 {
+    width: 80px !important;   /* поставь нужный размер */
+    height: 80px !important;
+}
+
+/* Левый сайдбар — светло-серый */
+aside#sidebar, 
+div#sidebar, 
+#sidebar {
+    background-color: #f2f2f2 !important;
+}
+
+/* Красная вертикальная линия справа */
+aside#sidebar::after,
+div#sidebar::after,
+#sidebar::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 3px;
+    height: 100%;
+    background: linear-gradient(180deg, #ff4d4d, #b30000);
+    z-index: 9999;
+    pointer-events: none;
+}
